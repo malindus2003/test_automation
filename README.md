@@ -39,6 +39,10 @@ npx playwright test
 -   `generate_excel.js`: Utility script to generate the Excel report from results.
 -   `run_discovery.js`: Script used to discover actual outputs from the live application.
 
-## Test Results
+## Git Repository
 
-The results are recorded in `Assignment 1 - Test cases.xlsx` as required by the assignment guidelines. Each test case includes the input type, rationale, and the actual output produced by the application compared against the expected correct Sinhala transliteration.
+-   **Public Repo Link**: https://github.com/malindus2003/test_automation
+
+## Authors
+
+-   **Malindu Sankalpa** (Reg No: IT23348820)

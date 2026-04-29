@@ -18,18 +18,18 @@ const fs = require('fs');
   for (const tc of testCases) {
     console.log(`Running TC: ${tc.id}`);
     
-    // Clear everything
-    await page.click('button[aria-label="Clear"]'); 
-    await page.waitForFunction(s => document.querySelector(s).value === '', outputSelector);
-    
+    // Clear input
+    await page.click('button[aria-label="Clear"]');
+    await page.waitForTimeout(500);
+
     // Fill input
     await page.fill(inputSelector, tc.input);
     
     // Click Transliterate
     await page.click('button:has-text("Transliterate")');
     
-    // Wait for output
-    await page.waitForTimeout(1500); 
+    // Wait for output (Be patient for long texts)
+    await page.waitForTimeout(5000); 
     
     const actualOutput = await page.inputValue(outputSelector);
     results.push({

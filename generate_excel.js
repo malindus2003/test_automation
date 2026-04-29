@@ -72,8 +72,8 @@ async function generate() {
     });
   });
 
-  await workbook.xlsx.writeFile('Assignment 1 - Test cases.xlsx');
-  console.log('Excel file generated: Assignment 1 - Test cases.xlsx');
+  await workbook.xlsx.writeFile('IT23348820 - Test cases.xlsx');
+  console.log('Excel file generated: IT23348820 - Test cases.xlsx');
 }
 
 generate();
